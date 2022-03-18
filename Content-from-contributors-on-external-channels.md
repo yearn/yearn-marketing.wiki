@@ -1,0 +1,1 @@
+todo from worms: bring the content from this page to this wiki https://www.notion.so/yearnfinance/3af555928115414faab72ef87a18006c?v=fa2d62a375854600a7474a47bda64983
